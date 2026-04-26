@@ -1,0 +1,27 @@
+# Data — not included in repository
+data/
+data_proyecciones/
+
+# Model outputs and runs
+runs/
+
+# NumPy arrays and model weights
+*.npy
+*.h5
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
